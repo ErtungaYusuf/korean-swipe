@@ -72,7 +72,7 @@ h1{margin:0;font-size:25px;line-height:1.15}
 .tap{position:absolute;bottom:30px;left:0;right:0;text-align:center;font-size:14px;color:var(--soft)}
 .b{overflow:hidden}.b .word i{display:inline-block;font-style:normal}.scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .word{line-height:1.08;margin:0;white-space:nowrap}
-.f .ipa{font-size:20px;margin:6px 0 12px}.f .word{margin-top:8px}
+.f .say{margin-top:14px}.f .word{margin-top:8px}
 .b .word{font-size:28px}.scroll{scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}.scroll.more{-webkit-mask:linear-gradient(#000 calc(100% - 34px),#0000);mask:linear-gradient(#000 calc(100% - 34px),#0000)}
 .b .ipa{margin:2px 0 0;color:var(--soft)}
 .pics{display:flex;justify-content:center;align-items:center;gap:10px;margin:2px 0 9px;padding:9px;border-radius:12px;background:#d5e6e0}
@@ -385,7 +385,7 @@ function make(w) {
   const inner = el('div', 'inner'), f = el('div', 'face f'), b = el('div', 'face b'), box = el('div', 'scroll');
   const word = el('p', 'word', w.word);
   const rim = frame(true), run = rim.querySelector('.run');
-  const ink = el('div', 'print'); f.append(frame(false), rim, ink); ink.append(el('div', 'corner', w.pos), el('div', 'level', w.r), word, el('i', 'dash'), el('p', 'ipa', w.ipa), ear(w), el('div', 'tap'));
+  const ink = el('div', 'print'); f.append(frame(false), rim, ink); ink.append(el('div', 'corner', w.pos), el('div', 'level', w.r), word, el('i', 'dash'), ear(w), el('div', 'tap'));
   const mine = card; mine.fill = () => {
     mine.fill = null;
     const hear = el('div', 'hear'); hear.append(el('p', 'ipa', w.ipa), ear(w));
